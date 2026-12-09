@@ -23,4 +23,66 @@ public class Main {
   
   - Java Identifiers: variables must be identified with unique names. Those unique names are "Identifiers".
   
+  - Numbers: Primitive Number Types: 
+  Integer Type: byte(-128..127), short(-32768..32767), int(-2147483647..2147483647), long(-9223372036854775808..9223372036854775807); Floating Point Type: float(f), double(d)
+  - Boolean Data Types: Can only take 2 values "true" or "false".Mostly used for conditional testing.
+  - Primitive data-type holds a value, but, non-primitives data-types can be "null".
+  - Var ==> Intoduced in Java10(2018). Ex. var = 14, will take data-type automatically & accordingly.
   
+  - Type Casting: Converting one data type into another.
+  2 main types of type-casting: Widening Casting(automatic)--> converting smaller data type to large type size. No risk of losing information.;  Narrowing Casting(manual)--> converting a larger type to smaller type size by placing () in front of value. May result in data loss.
+  - Java Operators: 
+  Arithmetic Operators: +, -, *, /, %, ++(increment), --(decrement);{ ++x-> increment by 1}
+  
+  Assignment Operators: 
+  A list of all assignment operators:
+Operator	Example	Same As	
+=	x = 5	x = 5	
++=	x += 3	x = x + 3	
+-=	x -= 3	x = x - 3	
+*=	x *= 3	x = x * 3	
+/=	x /= 3	x = x / 3	
+%=	x %= 3	x = x % 3	
+&=	x &= 3	x = x & 3	
+|=	x |= 3	x = x | 3	
+^=	x ^= 3	x = x ^ 3	
+>>=	x >>= 3	x = x >> 3	
+<<=	x <<= 3	x = x << 3	
+
+  Comparison Operators: 
+  A list of all comparison operators:
+Operator	Name	Example
+==	Equal to	x == y	
+!=	Not equal	x != y	
+>	Greater than	x > y	
+<	Less than	x < y	
+>=	Greater than or equal to	x >= y	
+<=	Less than or equal to	x <= y 
+
+Logical Operators:
+Logical operators are used to determine the logic between variables or values, by combining multiple conditions::
+Operator	Name	Description	Example
+&& 	Logical and	Returns true if both statements are true 	x<5 &&  x < 10	
+|| 	Logical or Returns true if one of the statement is true	x<5 || x < 4	
+! Logical not	Reverse the result,returns false if the result is true !(x<5 && x<10)
+Bitwise Operators
+
+- Java Operator Precedence: Java follows order of operations rules to decide which part to calculate first.
+Order of Operations
+Here are some common operators, from highest to lowest priority:
+() - Parentheses
+*, /, % - Multiplication, Division, Modulus
++, - - Addition, Subtraction
+>, <, >=, <= - Comparison
+==, != - Equality
+&& - Logical AND
+|| - Logical OR
+= - Assignment
+
+- Java Strings: Contains collection of characters, inside Double Quotes(" ").
+Actually an objects, contains methods---> length(), toUpperCase(), toLowerCase(), indexOf(), charAt(), equals(),trim()--> remove whiteSpace
+E.x. ---> Syso(VariableName.method()/indexOf("e"));
+Concatenation in Sentences: concat(), 
+
+- String Builder: 
+  String that can be changed.Can add,insert, replace, delete, and reverse text
