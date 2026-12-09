@@ -85,4 +85,5 @@ E.x. ---> Syso(VariableName.method()/indexOf("e"));
 Concatenation in Sentences: concat(), 
 
 - String Builder: 
-  String that can be changed.Can add,insert, replace, delete, and reverse text
+  String that can be changed.Can add,insert, replace, delete, and reverse text.
+  E.x. ---> StringBuilder sb = new StringBuilder(); sb.apend("Let\'s"); sb.append("Go"); Syso(sb);
