@@ -94,3 +94,11 @@ Concatenation in Sentences: concat(),
 Math.max(x, y); Math.min(x,y); Math.sqrt(x); Math.abs(x)--> will return absolute(positive) value of x; Math.pow(x,y)--->will return value of: x^y; 
 Rounding Method: Math.round(x)--->rounds to nearest integer like: 5.4-->5.0 & if 5.5-->6.0 ; Math.ceil(x)--->rounds up(returns the smallest integer greater than or equal to x); Math.floor(x)--->rounds down(returns the largest integer less than or equal to x).
 Random Numbers: Math.random().... e.x: int randomNum =(int)(Math.random()*endNumber)
+- Boolean Expression:like, true or false; on or off; yes or no. Can use "Comparison Operator", like===> >(greater than), ==(equal to). E.g: syso(10>9);
+- Java Conditions & If Statements
+Conditions: a<b; a<=b; a>b; a>=b; a==b; a!=b
+Conditional Statements: if; else; else-if; switch;
+Short Hand if...else =====> known as "ternary operator". 
+syntax: variable = (condition) ? expressionTrue : expressionFalse;
+
+
