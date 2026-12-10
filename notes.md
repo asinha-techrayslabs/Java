@@ -100,5 +100,10 @@ Conditions: a<b; a<=b; a>b; a>=b; a==b; a!=b
 Conditional Statements: if; else; else-if; switch;
 Short Hand if...else =====> known as "ternary operator". 
 syntax: variable = (condition) ? expressionTrue : expressionFalse;
+Java Logical Operators in Condition: 
+&& (AND) - all conditions must be true
+|| (OR) - at least one condition must be true
+! (NOT) - reverses a condition (true = false, false = true)
+
 
 
