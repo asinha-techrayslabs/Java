@@ -87,3 +87,5 @@ Concatenation in Sentences: concat(),
 - String Builder: 
   String that can be changed.Can add,insert, replace, delete, and reverse text.
   E.x. ---> StringBuilder sb = new StringBuilder(); sb.apend("Let\'s"); sb.append("Go"); Syso(sb);
+ - Append(), insert(position, text), replace(start, end, text), delete(start, end), reverse(){reverse order of characters}
+ Convert to String---> toString(), to turn StringBuilder into normal "String".
