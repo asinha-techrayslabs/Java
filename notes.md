@@ -89,3 +89,8 @@ Concatenation in Sentences: concat(),
   E.x. ---> StringBuilder sb = new StringBuilder(); sb.apend("Let\'s"); sb.append("Go"); Syso(sb);
  - Append(), insert(position, text), replace(start, end, text), delete(start, end), reverse(){reverse order of characters}
  Convert to String---> toString(), to turn StringBuilder into normal "String".
+
+- Java Math ===> Methoda that allows to perform mathematical tasks on numbers
+Math.max(x, y); Math.min(x,y); Math.sqrt(x); Math.abs(x)--> will return absolute(positive) value of x; Math.pow(x,y)--->will return value of: x^y; 
+Rounding Method: Math.round(x)--->rounds to nearest integer like: 5.4-->5.0 & if 5.5-->6.0 ; Math.ceil(x)--->rounds up(returns the smallest integer greater than or equal to x); Math.floor(x)--->rounds down(returns the largest integer less than or equal to x).
+Random Numbers: Math.random().... e.x: int randomNum =(int)(Math.random()*endNumber)
