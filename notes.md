@@ -104,6 +104,7 @@ Java Logical Operators in Condition:
 && (AND) - all conditions must be true
 || (OR) - at least one condition must be true
 ! (NOT) - reverses a condition (true = false, false = true)
+- Java Switch Case: writing many "if...else" statements, can use "switch" statement.
 
 
 
