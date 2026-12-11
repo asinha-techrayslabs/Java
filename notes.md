@@ -112,7 +112,10 @@ Java Logical Operators in Condition:
  - For Loop: 
  Syntax: for (initialization; condition; update) {//code block to be executed}
  - Nested Loop: Place a loop inside another loop . "Inner loop & Outer Loop" 
- 
+- for-each loop =====> to loop through the elements in array.
+Syntax: for(data-type variableName : arrayName){ //code to be executed}
+
+
  
  
  
