@@ -32,7 +32,4 @@ System.out.println(countDown);
 countDown--;
 } System.out.println("HAPPY NEW YEAR"); 
 System.out.println("==============================================");
-
-
-
 }}

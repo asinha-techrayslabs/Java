@@ -104,10 +104,26 @@ Java Logical Operators in Condition:
 && (AND) - all conditions must be true
 || (OR) - at least one condition must be true
 ! (NOT) - reverses a condition (true = false, false = true)
-- Java Switch Case: writing many "if...else" statements, can use "switch" statement.
+- Java Switch Case: writing many "if...else" statements, ca
 - Java While Loop : Execute a block of code as long as specified condition is treue.
- e.g. : while(condition) {
+  Syntax: while(condition) {
 // Code block to be executed.
  }
-
+ - For Loop: 
+ Syntax: for (initialization; condition; update) {//code block to be executed}
+ - Nested Loop: Place a loop inside another loop . "Inner loop & Outer Loop" 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ========================================================================
+ From "baeldung.com"
+ scriptfp for main method ==> used for compstibility between processors when working with floating values "public scriptfp static void main(String[] args)"
+ -------------
+final static synchronized scriptfp void main(final String[] args){}
 
