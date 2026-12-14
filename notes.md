@@ -105,7 +105,7 @@ Java Logical Operators in Condition:
 || (OR) - at least one condition must be true
 ! (NOT) - reverses a condition (true = false, false = true)
 - Java Switch Case: writing many "if...else" statements, ca
-- Java While Loop : Execute a block of code as long as specified condition is treue.
+- Java While Loop : Execute a block of code as long as specified condition is true.
   Syntax: while(condition) {
 // Code block to be executed.
  }
@@ -115,7 +115,9 @@ Java Logical Operators in Condition:
 - for-each loop =====> to loop through the elements in array.
 Syntax: for(data-type variableName : arrayName){ //code to be executed}
 
+ARRAYS: 
 
+mooc.fi:    #Amrita@607
  
  
  
