@@ -42,5 +42,16 @@ continue;
 System.out.println(i);
 i++;
 }
+//Real-life Example
+int[] numbers = {3, -1, 7, 0, 9};
+for(int n : numbers) {
+if (n<0){
+continue;  //skip -ve numbers
+}
+if(n==0) {
+break; //stop loop when zero is found
+}
+System.out.println(n);
+}
 
 }}
